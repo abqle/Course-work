@@ -1,76 +1,320 @@
 <!DOCTYPE html>
 <html lang="en" class="index">
     <head>
-        <link rel="stylesheet" href="styles/main.css">
-        <title>Nail | HK Wiki</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#080A0D">
+        <link rel="stylesheet" href="styles/index.css">
+        <title>Hollow Knight | HK Wiki</title>
     </head>
 
     <body>
         <header>
             <nav class="top-navbar">
                 <div class="top-navbar-logo">
-                <a href="#">
-                    <img src="images/HK_Logo.png" alt="HK Logo" decoding="async" >
-                </a>
+                    <a href="index.html">
+                        <img src="images/HK_Logo.png" alt="HK Logo" decoding="async">
+                    </a>
                 </div>
                 <div class="top-navbar-links">
                     <ul>
                         <li>
-                            <a href="#">Encyclopedia</a>
+                            <a href="Wiki.html">Encyclopedia</a>
                         </li>
                         <li>
-                            <a href="#">News</a>
+                            <a href="#news">News</a>
                         </li>
                         <li>
-                            <a href="#">About</a>
+                            <a href="#about">About</a>
                         </li>
                         <li>
-                            <a href="#">Merch</a>
+                            <a href="#merchandise">Merch</a>
                         </li>
                         <li>
-                            <a href="#">Buy Now</a>
+                            <a href="#merchandise">Buy Now</a>
                         </li>
                     </ul>
                 </div>
             </nav>
         </header>
-    </body>
-    <div class="footer-wrapper">
-        <footer>
-            <div class="teamcherry-logo">
-                <a href="https://www.teamcherry.com.au/">
-                    <img src="images/Team_Cherry_Logo.png" alt="Team Cherry Logo" decoding="async">
-                </a>
-            </div>
-            <div class="socials">
-                <div class="twitter-logo">
-                <a href="#">
-                    <img src="images/Twitter.svg" alt="Twitter Logo" decoding="async">
-                </a>
-                <label for="twitter-logo">Twitter</label>
-            </div>
-            <div class="youtube-logo">
-                <a href="#">
-                    <img src="images/YouTube.svg" alt="YouTube Logo" decoding="async">
-                </a>
-                <label for="youtube-logo">YouTube</label>
-            </div>
-                <div class="facebook-logo">
-                <a href="#">
-                    <img src="images/Facebook.svg" alt="Facebook Logo" decoding="async">
-                </a>
-                <label for="facebook-logo">Facebook</label>
-            </div>
-            </div>
-            <div class="footer-bottom">
-                <div class="copyright">
-                    <p>Hollow Knight is &copy Copyright 2025 Team Cherry</p>
-                </div>
-                <div class="contact">
-                    <p>ContactTeamCherry@gmail.com</p>
-                </div>
-            </div>
-        </footer>
-    </div>
 
+        <main class="landing">
+            <section class="landing-section hero" id="hero">
+                <div class="landing-inner">
+                    <div class="hero-content">
+                        <img class="hero-ornament hero-ornament-top" src="images/landing/ornament-top.png" alt="" decoding="async">
+                        <h1>hollow knight</h1>
+                        <p class="hero-description">
+                            Descend into the forgotten kingdom. Explore ruins, fight
+                            ancient enemies and solve Hallownest&rsquo;s mysteries
+                        </p>
+                        <div class="hero-actions">
+                            <a class="button button-outline" href="#trailer">Watch trailer</a>
+                            <a class="button button-gradient" href="#merchandise">Buy now</a>
+                        </div>
+                        <img class="hero-ornament hero-ornament-bottom" src="images/landing/ornament-bottom.png" alt="" decoding="async">
+                        <a class="scroll-hint" href="#trailer">Scroll to descend &darr;</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section trailer-section" id="trailer">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">01</span>
+                        <h2 class="section-heading">Launch trailer</h2>
+                    </header>
+                    <div class="trailer-frame">
+                        <button class="play-button" type="button" aria-label="Open trailer" data-open-trailer>
+                            <img class="play-disc" src="images/landing/play-disc.svg" alt="" decoding="async">
+                            <img class="play-triangle" src="images/landing/play-triangle.svg" alt="" decoding="async">
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section about-section" id="about">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">02</span>
+                        <h2 class="section-heading">About</h2>
+                    </header>
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <p class="about-lead">
+                                Beneath the surface lies an entire kingdom, long
+                                forgotten and teeming with secrets.
+                            </p>
+                            <p class="about-copy">
+                                Explore twisting caverns, ancient cities, and infected
+                                lands. Each new path unveils a fragment of the
+                                world&rsquo;s history, and of those who once dwelled
+                                within.
+                            </p>
+                            <p class="about-copy">
+                                There are no safe routes here &mdash; only silence,
+                                darkness, and the lingering echoes of a civilization
+                                that once flourished.
+                            </p>
+                        </div>
+                        <aside class="about-aside">
+                            <img class="about-character" src="images/landing/about-character.png" alt="Hollow Knight character artwork" decoding="async">
+                            <blockquote class="about-quote">
+                                <p>&laquo; Within silence,<br>answers lie &raquo;</p>
+                            </blockquote>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section gameplay-section" id="gameplay">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">03</span>
+                        <h2 class="section-heading">Gameplay</h2>
+                    </header>
+                    <div class="gameplay-grid">
+                        <article class="gameplay-card">
+                            <div class="gameplay-image">
+                                <img src="images/landing/gameplay-exploration.png" alt="Exploration in Hallownest" decoding="async">
+                            </div>
+                            <h3>Exploration</h3>
+                            <p>
+                                Unearth new domains, hidden passages, and forgotten
+                                corners of the kingdom
+                            </p>
+                        </article>
+                        <article class="gameplay-card">
+                            <div class="gameplay-image">
+                                <img src="images/landing/gameplay-battles.png" alt="A battle in Hollow Knight" decoding="async">
+                            </div>
+                            <h3>Battles</h3>
+                            <p>
+                                Master your movements and study the nature of more
+                                than 130 enemies
+                            </p>
+                        </article>
+                        <article class="gameplay-card">
+                            <div class="gameplay-image">
+                                <img src="images/landing/gameplay-abilities.png" alt="Hollow Knight abilities" decoding="async">
+                            </div>
+                            <h3>Abilities</h3>
+                            <p>
+                                Acquire new powers and return to where the path was
+                                once sealed
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section reviews-section" id="reviews">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">04</span>
+                        <h2 class="section-heading">Reviews and awards</h2>
+                    </header>
+                    <img class="reviews-emblem" src="images/landing/reviews-emblem.png" alt="Hollow Knight emblem" decoding="async">
+                    <div class="reviews-list">
+                        <blockquote class="review-quote">
+                            &ldquo;It&rsquo;s a deep dive into a dark place, and a
+                            brilliantly rich experience.&rdquo;
+                            <cite>
+                                9/10 &ndash;
+                                <a href="https://www.gameinformer.com/" target="_blank" rel="noreferrer">Game Informer</a>
+                            </cite>
+                        </blockquote>
+                        <blockquote class="review-quote">
+                            &ldquo;Truly a masterpiece of gaming if there ever was one,
+                            and certainly art worthy of being in a museum.&rdquo;
+                            <cite>
+                                10/10 &ndash;
+                                <a href="https://www.destructoid.com/review-hollow-knight-427608.phtml" target="_blank" rel="noreferrer">Destructoid</a>
+                            </cite>
+                        </blockquote>
+                        <blockquote class="review-quote">
+                            &ldquo;Best Platformer 2017 &mdash; The joy of discovery,
+                            always hard-earned, never handed to you.&rdquo;
+                            <cite>
+                                92/100 &ndash;
+                                <a href="https://www.pcgamer.com/best-platformer-2017-hollow-knight/" target="_blank" rel="noreferrer">PC Gamer</a>
+                            </cite>
+                        </blockquote>
+                    </div>
+                    <div class="award-logos">
+                        <img src="images/landing/award-1.png" alt="Award emblem" decoding="async">
+                        <img src="images/landing/award-2.png" alt="Award emblem" decoding="async">
+                        <img src="images/landing/award-3.png" alt="Award emblem" decoding="async">
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section soundtrack-section" id="soundtrack">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">05</span>
+                        <h2 class="section-heading">Game and soundtrack</h2>
+                    </header>
+                    <img class="soundtrack-mascot" src="images/landing/soundtrack-mascot.png" alt="Hollow Knight character" decoding="async">
+                    <div class="platform-logos" aria-label="Available on supported platforms">
+                        <img src="images/landing/platform-steam.png" alt="Steam" decoding="async">
+                        <img src="images/landing/platform-gog.png" alt="GOG" decoding="async">
+                        <img src="images/landing/platform-playstation.png" alt="PlayStation" decoding="async">
+                        <img src="images/landing/platform-xbox.png" alt="Xbox" decoding="async">
+                    </div>
+                    <img class="game-banner" src="images/landing/game-banner.png" alt="Hollow Knight game artwork" decoding="async">
+                    <div class="soundtrack-grid">
+                        <div class="soundtrack-copy">
+                            <h3>A Haunting, Orchestral Score</h3>
+                            <p>
+                                Composed and produced by Christopher Larkin, Hollow
+                                Knight&rsquo;s epic score is woven throughout the game,
+                                echoing the sadness of a majestic civilisation brought
+                                to ruin.
+                            </p>
+                            <a class="button button-gradient soundtrack-cta" href="#merchandise">
+                                Purchase the official soundtrack <span>&rarr;</span>
+                            </a>
+                        </div>
+                        <img class="soundtrack-art" src="images/landing/soundtrack-art.png" alt="Hollow Knight soundtrack artwork" decoding="async">
+                    </div>
+                </div>
+            </section>
+
+            <section class="landing-section merchandise-section" id="merchandise">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">06</span>
+                        <h2 class="section-heading">Merchandise</h2>
+                    </header>
+                    <img class="merchandise-main" src="images/landing/merch-main.png" alt="Hollow Knight merchandise collection" decoding="async">
+                    <img class="merchandise-lower" src="images/landing/merch-lower.png" alt="Hollow Knight merchandise" decoding="async">
+                </div>
+            </section>
+
+            <section class="landing-section news-section" id="news">
+                <div class="landing-inner">
+                    <header class="section-header">
+                        <span class="section-number">07</span>
+                        <h2 class="section-heading">News</h2>
+                    </header>
+                    <div class="news-grid">
+                        <article class="news-card">
+                            <img src="images/landing/news-switch2.png" alt="Hollow Knight announcement" decoding="async">
+                            <div class="news-card-content">
+                                <time datetime="2026-03-06">06 March 2026</time>
+                                <h3>
+                                    Hollow knight arrives on Nintendo switch 2, PS 5
+                                    &amp; Xbox series X|S!
+                                </h3>
+                            </div>
+                            <span class="news-arrow" aria-hidden="true">&rarr;</span>
+                        </article>
+                        <article class="news-card">
+                            <img src="images/landing/news-silksong.png" alt="Silksong update artwork" decoding="async">
+                            <div class="news-card-content">
+                                <time datetime="2026-02-05">05 February 2026</time>
+                                <h3>
+                                    Silksong patch 5 traditional chinese, german
+                                    updates &amp; more
+                                </h3>
+                            </div>
+                            <span class="news-arrow" aria-hidden="true">&rarr;</span>
+                        </article>
+                    </div>
+                    <a class="button button-gradient news-cta" href="#news">
+                        See all news <span>&rarr;</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <dialog class="trailer-dialog" id="trailer-dialog" aria-labelledby="trailer-dialog-title">
+            <div class="dialog-panel">
+                <button class="dialog-close" type="button" aria-label="Close trailer dialog" data-close-trailer>&times;</button>
+                <h2 id="trailer-dialog-title">Launch trailer</h2>
+                <p>To play the trailer, add its video URL in <code>script.js</code>.</p>
+            </div>
+        </dialog>
+
+        <div class="footer-wrapper">
+            <footer>
+                <div class="teamcherry-logo">
+                    <a href="https://www.teamcherry.com.au/">
+                        <img src="images/Team_Cherry_Logo.png" alt="Team Cherry Logo" decoding="async">
+                    </a>
+                </div>
+                <div class="socials">
+                    <div class="twitter-logo">
+                        <a href="#">
+                            <img src="images/Twitter.svg" alt="Twitter Logo" decoding="async">
+                        </a>
+                        <label for="twitter-logo">Twitter</label>
+                    </div>
+                    <div class="youtube-logo">
+                        <a href="#">
+                            <img src="images/YouTube.svg" alt="YouTube Logo" decoding="async">
+                        </a>
+                        <label for="youtube-logo">YouTube</label>
+                    </div>
+                    <div class="facebook-logo">
+                        <a href="#">
+                            <img src="images/Facebook.svg" alt="Facebook Logo" decoding="async">
+                        </a>
+                        <label for="facebook-logo">Facebook</label>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>Hollow Knight is &copy Copyright 2025 Team Cherry</p>
+                    </div>
+                    <div class="contact">
+                        <p>ContactTeamCherry@gmail.com</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <script src="script.js" defer></script>
+    </body>
 </html>

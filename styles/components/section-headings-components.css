@@ -1,0 +1,19 @@
+.section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 22px;
+    margin-bottom: 50px;
+}
+
+.section-number {
+    color: #4b5357;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.section-heading {
+    font-family: 'Trajan Pro', Trajan, 'Times New Roman', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+}

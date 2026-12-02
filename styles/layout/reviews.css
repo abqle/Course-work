@@ -1,0 +1,52 @@
+.reviews-section {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.reviews-emblem {
+    display: block;
+    width: 287px;
+    margin: 20px auto 40px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    margin: 0 auto;
+    max-width: 1080px;
+}
+
+.review-quote {
+    font-size: 32px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.review-quote p {
+    margin-bottom: 12px;
+}
+
+.review-quote cite {
+    display: block;
+    margin-top: 12px;
+    font-style: normal;
+}
+
+.review-quote a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.award-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    margin-top: 70px;
+}
+
+.award-logos img {
+    max-height: 200px;
+    width: auto;
+    object-fit: contain;
+}

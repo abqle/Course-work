@@ -1,0 +1,169 @@
+@media (max-width: 700px) {
+    header .top-navbar {
+        position: static;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 6px 0;
+        font-size: 1rem;
+    }
+
+    .top-navbar-links {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .top-navbar-links ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .top-navbar-links li {
+        padding: 4px 8px;
+    }
+
+    main.landing {
+        padding-top: 0;
+    }
+
+    .socials {
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .landing-inner {
+        width: min(1280px, 100% - 80px);
+    }
+
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .gameplay-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .soundtrack-grid,
+    .news-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .platform-logos {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .award-logos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 640px) {
+    .landing-inner {
+        width: calc(100% - 40px);
+    }
+
+    .landing-section {
+        padding: 60px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(20px, 8.4vw, 42px);
+    }
+
+    .hero-description {
+        font-size: 20px;
+    }
+
+    .section-header {
+        gap: 14px;
+        margin-bottom: 36px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .section-number {
+        font-size: 18px;
+    }
+
+    .about-lead {
+        font-size: 24px;
+    }
+
+    .about-copy,
+    .soundtrack-copy p,
+    .review-quote {
+        font-size: 19px;
+    }
+
+    .about-quote,
+    .soundtrack-copy h3,
+    .gameplay-card h3 {
+        font-size: 24px;
+    }
+
+    .gameplay-card p,
+    .news-card h3 {
+        font-size: 19px;
+    }
+
+    .reviews-emblem {
+        width: 200px;
+        margin: 10px auto 30px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .scroll-hint {
+        margin-top: 50px;
+    }
+
+    .gameplay-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .news-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 20px 60px;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+    }
+
+    .button {
+        height: 54px;
+        font-size: 19px;
+    }
+
+    .button span {
+        font-size: 26px;
+    }
+
+    .soundtrack-cta,
+    .news-cta {
+        width: 100%;
+    }
+}

@@ -1,0 +1,15 @@
+.merchandise-section {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.merchandise-main,
+.merchandise-lower {
+    display: block;
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.merchandise-main {
+    margin-bottom: 40px;
+}

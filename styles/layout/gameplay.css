@@ -1,0 +1,39 @@
+.gameplay-section {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gameplay-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+}
+
+.gameplay-card {
+    text-align: center;
+}
+
+.gameplay-image {
+    width: 100%;
+    aspect-ratio: 360 / 174;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.gameplay-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gameplay-card h3 {
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.gameplay-card p {
+    margin-top: 10px;
+    color: #b9c0c6;
+    font-size: 22px;
+    line-height: 1.3;
+}
