@@ -1,0 +1,17 @@
+:root.wiki {
+    background-color: #393D4B;
+    font-family: 'Perpetua Antiqua';
+    color: white;
+    letter-spacing: 0.03em;
+    font-weight: 100;
+    line-height: 1.5em;
+}
+
+:root.index {
+    background-color: #080A0D;
+    font-family: 'Perpetua Antiqua';
+    color: white;
+    letter-spacing: 0.03em;
+    font-weight: 100;
+    line-height: 1.5em;
+}

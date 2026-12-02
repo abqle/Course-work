@@ -1,0 +1,30 @@
+.quote-text blockquote {
+    margin-top: 20px;
+    font-family: "Perpetua Antiqua Italic";
+    text-align: center;
+    letter-spacing: 0.05em;
+}
+
+.quote-text cite {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -10px;
+}
+
+.quote-text::before {
+    content: "";
+    display: block;
+    width: 211px;
+    aspect-ratio: 672 / 92;
+    background: url(../../images/Top_Decoration.png) center / contain no-repeat;
+    margin: 10px auto;
+}
+
+.quote-text::after {
+    content: "";
+    display: block;
+    width: 191px;
+    aspect-ratio: 597 / 49;
+    background: url(../../images/Bottom_Decoration.png) center / contain no-repeat;
+    margin: 5px auto 20px;
+}

@@ -1,0 +1,113 @@
+.infobox {
+    background-image: url('../../images/Infobox_Background.png');
+}
+
+.infobox-content div {
+    display: none;
+}
+
+#infobox-content-nav-btn-1:checked ~ .infobox-content #infobox-content-1,
+#infobox-content-nav-btn-2:checked ~ .infobox-content #infobox-content-2,
+#infobox-content-nav-btn-3:checked ~ .infobox-content #infobox-content-3,
+#infobox-content-nav-btn-4:checked ~ .infobox-content #infobox-content-4,
+#infobox-content-nav-btn-5:checked ~ .infobox-content #infobox-content-5 {
+    display: block;
+}
+
+#infobox-content-nav-btn-1:checked ~ .infobox-tabs label[for="infobox-content-nav-btn-1"]::after,
+#infobox-content-nav-btn-2:checked ~ .infobox-tabs label[for="infobox-content-nav-btn-2"]::after,
+#infobox-content-nav-btn-3:checked ~ .infobox-tabs label[for="infobox-content-nav-btn-3"]::after,
+#infobox-content-nav-btn-4:checked ~ .infobox-tabs label[for="infobox-content-nav-btn-4"]::after,
+#infobox-content-nav-btn-5:checked ~ .infobox-tabs label[for="infobox-content-nav-btn-5"]::after {
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), white, rgba(255, 255, 255, 0)) 47% 0%;
+    content: "";
+    height: 1px;
+    display: block;
+    width: 125%;
+    justify-self: center;
+}
+
+input[type=radio] {
+    display: none;
+}
+
+.infobox .infobox-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 5px;
+    margin: 10px 0 10px;
+}
+
+.infobox .infobox-tabs label {
+    cursor: pointer;
+}
+
+.infobox .content-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    margin: 0px 0 10px;
+    height: 50px;
+    font-weight: lighter;
+}
+
+.infobox .content-image {
+    text-align: center;
+}
+
+.infobox-content {
+    display: flex;
+}
+
+.content-image figcaption {
+    font-family: "Perpetua Antiqua Italic";
+    padding: 10px;
+}
+
+.content-image figcaption::before {
+    content: "";
+    display: block;
+    width: 211px;
+    aspect-ratio: 672 / 92;
+    background: url(../../images/Top_Decoration.png) center / contain no-repeat;
+    margin: 10px auto;
+}
+
+.content-image figcaption::after {
+    content: "";
+    display: block;
+    width: 192px;
+    aspect-ratio: 597 / 49;
+    background: url(../../images/Bottom_Decoration.png) center / contain no-repeat;
+    margin: 10px auto;
+}
+
+.infobox table {
+    width: 100%;
+    padding: 20px 0 0 0;
+}
+
+.infobox table td {
+    padding: 10px;
+}
+
+.infobox table td:nth-child(2n + 1) {
+    float: left;    
+}
+
+.infobox table td:nth-child(2n) {
+    float: right;
+}
+
+.infobox table tr::before {
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), white, rgba(255, 255, 255, 0)) 47% 0%;
+    content: "";
+    height: 1px;
+    display: block;
+    width: 100%;
+    justify-self: center;
+    margin-bottom: 5px;
+}

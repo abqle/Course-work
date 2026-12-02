@@ -1,0 +1,10 @@
+.toc {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(8, 10, 13, 62%);
+    padding: 5px 20px 0px 20px;
+    box-shadow: 0 0 10px 10px rgba(8, 10, 13, 62%);
+    width: 250px;
+    height: fit-content;
+    margin: 30px 0 30px 0;
+}
