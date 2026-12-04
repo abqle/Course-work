@@ -7,3 +7,11 @@
     font-family: 'Perpetua Antiqua Italic';
     src: url(../../fonts/Perpetua\ Antiqua\ Italic.ttf);
 }
+
+@font-face {
+    font-family: 'Trajan';
+    src: url(../../fonts/Trajan-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
