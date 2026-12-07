@@ -9,7 +9,7 @@
     font-size: 26px;
     white-space: nowrap;
     transition: filter 0.2s ease, transform 0.2s ease;
-    min-width: 220px;
+    width: fit-content;
 }
 
 .button:hover {
