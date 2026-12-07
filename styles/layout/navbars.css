@@ -3,6 +3,8 @@
     background-color: rgba(16, 18, 23, 0.8);
     position: fixed;
     top: 0;
+    left: 0;
+    z-index: 1;
     width: 100%;
     font-size: 1.3rem;
     align-items: stretch;

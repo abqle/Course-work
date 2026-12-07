@@ -16,7 +16,12 @@
                         <img src="images/HK_Logo.png" alt="HK Logo" decoding="async">
                     </a>
                 </div>
-                <div class="top-navbar-links">
+                <button class="top-navbar-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="top-navbar-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="top-navbar-links" id="top-navbar-menu">
                     <ul>
                         <li>
                             <a href="Wiki.html">Encyclopedia</a>
@@ -61,14 +66,10 @@
             <section class="landing-section trailer-section" id="trailer">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">01</span>
                         <h2 class="section-heading">Launch trailer</h2>
                     </header>
                     <div class="trailer-frame">
-                        <button class="play-button" type="button" aria-label="Open trailer" data-open-trailer>
-                            <img class="play-disc" src="images/landing/play-disc.svg" alt="" decoding="async">
-                            <img class="play-triangle" src="images/landing/play-triangle.svg" alt="" decoding="async">
-                        </button>
+                        <iframe class="trailer-video" src="https://www.youtube.com/embed/UAO2urG23S4?si=XkLKFAuPcM-r_oVN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                 </div>
             </section>
@@ -76,7 +77,6 @@
             <section class="landing-section about-section" id="about">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">02</span>
                         <h2 class="section-heading">About</h2>
                     </header>
                     <div class="about-grid">
@@ -110,7 +110,6 @@
             <section class="landing-section gameplay-section" id="gameplay">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">03</span>
                         <h2 class="section-heading">Gameplay</h2>
                     </header>
                     <div class="gameplay-grid">
@@ -151,7 +150,6 @@
             <section class="landing-section reviews-section" id="reviews">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">04</span>
                         <h2 class="section-heading">Reviews and awards</h2>
                     </header>
                     <img class="reviews-emblem" src="images/landing/reviews-emblem.png" alt="Hollow Knight emblem" decoding="async">
@@ -192,7 +190,6 @@
             <section class="landing-section soundtrack-section" id="soundtrack">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">05</span>
                         <h2 class="section-heading">Game and soundtrack</h2>
                     </header>
                     <img class="soundtrack-mascot" src="images/landing/soundtrack-mascot.png" alt="Hollow Knight character" decoding="async">
@@ -224,7 +221,6 @@
             <section class="landing-section merchandise-section" id="merchandise">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">06</span>
                         <h2 class="section-heading">Merchandise</h2>
                     </header>
                     <img class="merchandise-main" src="images/landing/merch-main.png" alt="Hollow Knight merchandise collection" decoding="async">
@@ -235,7 +231,6 @@
             <section class="landing-section news-section" id="news">
                 <div class="landing-inner">
                     <header class="section-header">
-                        <span class="section-number">07</span>
                         <h2 class="section-heading">News</h2>
                     </header>
                     <div class="news-grid">
@@ -269,13 +264,6 @@
             </section>
         </main>
 
-        <dialog class="trailer-dialog" id="trailer-dialog" aria-labelledby="trailer-dialog-title">
-            <div class="dialog-panel">
-                <button class="dialog-close" type="button" aria-label="Close trailer dialog" data-close-trailer>&times;</button>
-                <h2 id="trailer-dialog-title">Launch trailer</h2>
-                <p>To play the trailer, add its video URL in <code>script.js</code>.</p>
-            </div>
-        </dialog>
 
         <div class="footer-wrapper">
             <footer>
