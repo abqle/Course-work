@@ -6,7 +6,8 @@
 
 .toc::before {
     content: "";
-    position: absolute;
+    display: block;
+    margin: 0 auto;
     transform: translateY(-100%);
     width: 211px;
     aspect-ratio: 672 / 92;
