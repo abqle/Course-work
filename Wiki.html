@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" class="wiki">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="styles/index.css">
         <title>Nail | HK Wiki</title>
     </head>
@@ -13,7 +15,12 @@
                     <img src="images/HK_Logo.png" alt="HK Logo" decoding="async" >
                 </a>
                 </div>
-                <div class="top-navbar-links">
+                <button class="top-navbar-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="top-navbar-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="top-navbar-links" id="top-navbar-menu">
                     <ul>
                         <li>
                             <a href="Wiki.html">Encyclopedia</a>
@@ -391,43 +398,45 @@
                 </section>
             </main>
         </div>
-    </body>
-    <div class="footer-wrapper">
-        <footer>
-            <div class="teamcherry-logo">
-                <a href="https://www.teamcherry.com.au/">
-                    <img src="images/Team_Cherry_Logo.png" alt="Team Cherry Logo" decoding="async">
-                </a>
-            </div>
-            <div class="socials">
-                <div class="twitter-logo">
-                <a href="#">
-                    <img src="images/Twitter.svg" alt="Twitter Logo" decoding="async">
-                </a>
-                <label for="twitter-logo">Twitter</label>
-            </div>
-            <div class="youtube-logo">
-                <a href="#">
-                    <img src="images/YouTube.svg" alt="YouTube Logo" decoding="async">
-                </a>
-                <label for="youtube-logo">YouTube</label>
-            </div>
-                <div class="facebook-logo">
-                <a href="#">
-                    <img src="images/Facebook.svg" alt="Facebook Logo" decoding="async">
-                </a>
-                <label for="facebook-logo">Facebook</label>
-            </div>
-            </div>
-            <div class="footer-bottom">
-                <div class="copyright">
-                    <p>Hollow Knight is &copy Copyright 2025 Team Cherry</p>
-                </div>
-                <div class="contact">
-                    <p>ContactTeamCherry@gmail.com</p>
-                </div>
-            </div>
-        </footer>
-    </div>
 
+        <div class="footer-wrapper">
+            <footer>
+                <div class="teamcherry-logo">
+                    <a href="https://www.teamcherry.com.au/">
+                        <img src="images/Team_Cherry_Logo.png" alt="Team Cherry Logo" decoding="async">
+                    </a>
+                </div>
+                <div class="socials">
+                    <div class="twitter-logo">
+                    <a href="#">
+                        <img src="images/Twitter.svg" alt="Twitter Logo" decoding="async">
+                    </a>
+                    <label for="twitter-logo">Twitter</label>
+                </div>
+                <div class="youtube-logo">
+                    <a href="#">
+                        <img src="images/YouTube.svg" alt="YouTube Logo" decoding="async">
+                    </a>
+                    <label for="youtube-logo">YouTube</label>
+                </div>
+                    <div class="facebook-logo">
+                    <a href="#">
+                        <img src="images/Facebook.svg" alt="Facebook Logo" decoding="async">
+                    </a>
+                    <label for="facebook-logo">Facebook</label>
+                </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>Hollow Knight is &copy Copyright 2025 Team Cherry</p>
+                    </div>
+                    <div class="contact">
+                        <p>ContactTeamCherry@gmail.com</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+    <script src="script.js" defer></script>
+    </body>
 </html>
