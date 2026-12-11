@@ -2,22 +2,35 @@
 @import url(base/fonts.css);
 @import url(base/normalize.css);
 
-@import url(layout/navbars.css);
-@import url(layout/footer.css);
-@import url(layout/landing.css);
-@import url(layout/hero.css);
-@import url(layout/about.css);
-@import url(layout/gameplay.css);
-@import url(layout/reviews.css);
-@import url(layout/soundtrack.css);
-@import url(layout/merchandise.css);
-@import url(layout/news.css);
 
-@import url(components/navbars-components.css);
-@import url(components/footer-components.css);
 @import url(components/buttons-components.css);
-@import url(components/section-headings-components.css);
+@import url(components/footer-components.css);
 @import url(components/hero-components.css);
+@import url(components/infobox-components.css);
+@import url(components/main-components.css);
+@import url(components/navbars-components.css);
+@import url(components/quote-text-components.css);
+@import url(components/section-headings-components.css);
+@import url(components/table-of-contents-components.css);
 @import url(components/trailer-components.css);
 
+
+@import url(layout/about.css);
+@import url(layout/footer.css);
+@import url(layout/gameplay.css);
+@import url(layout/hero.css);
+@import url(layout/infobox.css);
+@import url(layout/landing.css);
+@import url(layout/main.css);
+@import url(layout/merchandise.css);
+@import url(layout/navbars.css);
+@import url(layout/news.css);
+@import url(layout/page-layout.css);
+@import url(layout/particles.css);
+@import url(layout/quote-text.css);
+@import url(layout/reviews.css);
+@import url(layout/soundtrack.css);
+@import url(layout/table-of-contents.css);
+
 @import url(layout/responsive.css);
+@import url(layout/keyframes.css);

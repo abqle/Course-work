@@ -1,0 +1,13 @@
+@keyframes float {
+    from {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.5;
+    }
+    to {
+        transform: translateY(-20vh);
+        opacity: 0;
+    }
+}
